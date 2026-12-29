@@ -10,4 +10,4 @@ formulaire.addEventListener("submit", function (event) {
 
   message.textContent = `Merci ${nom} ! ${service} demandée pour le ${date}.`;
   formulaire.reset();
-});
+};
